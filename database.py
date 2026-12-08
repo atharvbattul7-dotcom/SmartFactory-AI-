@@ -1,8 +1,11 @@
-
+import os
 import sqlite3
 from pathlib import Path
 
-DATABASE_PATH = Path(__file__).resolve().parent / "smartfactory.db"
+if os.getenv("VERCEL"):
+    DATABASE_PATH = Path("/tmp") / "smartfactory.db"
+else:
+    DATABASE_PATH = Path(__file__).resolve().parent / "smartfactory.db"
 
 # Existing demonstration machines from app.py
 INITIAL_MACHINES = [
