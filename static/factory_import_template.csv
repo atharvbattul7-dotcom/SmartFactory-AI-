@@ -1,0 +1,2 @@
+machine_name,status,efficiency,temperature,vibration,operating_hours,last_service_days,units_produced,target,defects,energy_kwh
+CNC Machine 06,Running,95,68,2.4,850,18,1200,1400,12,320
